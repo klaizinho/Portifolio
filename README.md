@@ -38,4 +38,5 @@ npm run dev        # then open http://localhost:3000/Portifolio/
 Every push to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to GitHub Pages
 (repository **Settings → Pages → Source: GitHub Actions**).
 
-The site is served under `/Portifolio`. For a custom domain or a `<user>.github.io` repository, build with `BASE_PATH=""`.
+On GitHub Pages the site is served under `/Portifolio`. On Vercel (which sets `VERCEL=1`) it is served from the domain root.
+To force a path, build with `BASE_PATH="..."`.

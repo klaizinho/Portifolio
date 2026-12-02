@@ -1,6 +1,7 @@
-/** Static export for GitHub Pages. The site lives at https://klaizinho.github.io/Portifolio/,
- *  so every path is prefixed with BASE_PATH (set BASE_PATH="" for a custom domain or a user site). */
-const basePath = process.env.BASE_PATH ?? "/Portifolio";
+/** Static export, published to GitHub Pages (https://klaizinho.github.io/Portifolio/) and Vercel.
+ *  Every path is prefixed with the base path below. */
+// On Vercel the site sits at the domain root; on GitHub Pages it lives under /Portifolio.
+const basePath = process.env.BASE_PATH ?? (process.env.VERCEL ? "" : "/Portifolio");
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
