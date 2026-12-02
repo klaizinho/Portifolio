@@ -1,0 +1,20 @@
+{
+  "name": "guilherme-klai-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio of Guilherme Klai, video editor. Next.js + React, exported as a static site for GitHub Pages.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build"
+  },
+  "dependencies": {
+    "next": "^15.5.4",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.0",
+    "@types/react": "^19.1.12",
+    "typescript": "^5.9.2"
+  },
+  "private": true
+}
