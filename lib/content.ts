@@ -52,7 +52,7 @@ export const PROJECTS: Project[] = [
   "client": "Alex Partridge · ADHD Chatter",
   "thumb": "DfsNIRTCH0l",
   "url": "https://www.instagram.com/reel/DfsNIRTCH0l/",
-  "views": 2851362,
+  "views": 3583784,
   "title": {
    "en": "Illustrated ADHD shorts — RSD, AuDHD, Night Owls",
    "pt": "Shorts ilustrados sobre TDAH — RSD, AuDHD, Night Owls"
@@ -62,8 +62,8 @@ export const PROJECTS: Project[] = [
    "pt": "Edição, ilustrações pintadas, stop motion, legendas"
   },
   "desc": {
-   "en": "Talking-head clips turned into square shorts with painted, stop-motion illustrations on every key idea. Five shorts in ten days, 2.8 million plays, the biggest at 1.3 million.",
-   "pt": "Clipes de celular transformados em shorts quadrados com ilustrações pintadas em stop motion em cada ideia-chave. Cinco shorts em dez dias, 2,8 milhões de plays, o maior com 1,3 milhão."
+   "en": "Talking-head clips turned into square shorts with painted, stop-motion illustrations on every key idea. Five shorts, 3.6 million plays, the biggest at 1.5 million.",
+   "pt": "Clipes de celular transformados em shorts quadrados com ilustrações pintadas em stop motion em cada ideia-chave. Cinco shorts, 3,6 milhões de plays, o maior com 1,5 milhão."
   }
  },
  {
@@ -73,7 +73,7 @@ export const PROJECTS: Project[] = [
   "client": "TJ Power",
   "thumb": "yt_0S0aCIoJUl8",
   "url": "https://www.youtube.com/watch?v=0S0aCIoJUl8",
-  "views": 6603059,
+  "views": 7268573,
   "title": {
    "en": "Neuroscience episodes — Dopamine habits, Doomscrolling",
    "pt": "Episódios de neurociência — Dopamina, Doomscrolling"
@@ -83,8 +83,8 @@ export const PROJECTS: Project[] = [
    "pt": "Edição, animações de cérebro, B-roll"
   },
   "desc": {
-   "en": "Long-form science episodes with engraved brain animations and B-roll. The two most recent passed 6.6 million views on YouTube.",
-   "pt": "Episódios longos de ciência com animações de cérebro em estilo gravura e B-roll. Os dois mais recentes passaram de 6,6 milhões de views no YouTube."
+   "en": "Long-form science episodes with engraved brain animations and B-roll. The two most recent passed 7.2 million views on YouTube.",
+   "pt": "Episódios longos de ciência com animações de cérebro em estilo gravura e B-roll. Os dois mais recentes passaram de 7,2 milhões de views no YouTube."
   }
  },
  {
@@ -94,7 +94,7 @@ export const PROJECTS: Project[] = [
   "client": "Nicky Byrne HQ",
   "thumb": "DGkW25wNyIV",
   "url": "https://www.instagram.com/reel/DCtJE-fpeub/",
-  "views": 3095344,
+  "views": 3097891,
   "title": {
    "en": "Podcast clips — Jill Scott, Louis Walsh, Coleen Rooney",
    "pt": "Cortes do podcast — Jill Scott, Louis Walsh, Coleen Rooney"
@@ -115,7 +115,7 @@ export const PROJECTS: Project[] = [
   "client": "James Smith · The Problem With",
   "thumb": "DRwRTHeE_5D",
   "url": "https://www.instagram.com/reel/DRwRTHeE-5D/",
-  "views": 1881379,
+  "views": 1881605,
   "title": {
    "en": "The Problem With — Sadia Khan and more",
    "pt": "The Problem With — Sadia Khan e outros"
@@ -157,7 +157,7 @@ export const PROJECTS: Project[] = [
   "client": "James Smith",
   "thumb": "yt_PewJBWJGvM0",
   "url": "https://www.youtube.com/watch?v=PewJBWJGvM0",
-  "views": 84648,
+  "views": 103453,
   "title": {
    "en": "Why buying a cool car will actually change your life",
    "pt": "Por que comprar um carro legal muda a sua vida"
@@ -178,7 +178,7 @@ export const PROJECTS: Project[] = [
   "client": "Batch LDN × Corduroy, Lowlu",
   "thumb": "DZFw1dSsyb3",
   "url": "https://www.instagram.com/reel/DZFw1dSsyb3/",
-  "views": 22106,
+  "views": 22194,
   "title": {
    "en": "Brand reels — Corduroy, Lowlu",
    "pt": "Reels de marca — Corduroy, Lowlu"
@@ -304,7 +304,7 @@ export const PROJECTS: Project[] = [
   "client": "Luther Wildin",
   "thumb": "yt_zMnNCjuosAA",
   "url": "https://www.youtube.com/watch?v=zMnNCjuosAA",
-  "views": 6328,
+  "views": 6379,
   "title": {
    "en": "Match day against Leyton Orient — a week in the life of a League 1 footballer",
    "pt": "Dia de jogo contra o Leyton Orient — uma semana na vida de um jogador da League 1"
@@ -443,7 +443,7 @@ export const POSTS: Post[] = [
   "p": "Instagram",
   "c": "Alex Partridge",
   "t": "RSD is the hardest part of ADHD",
-  "v": 1337969,
+  "v": 1540836,
   "u": "https://www.instagram.com/reel/DfsNIRTCH0l/",
   "sq": 1
  },
@@ -452,7 +452,7 @@ export const POSTS: Post[] = [
   "p": "Instagram",
   "c": "Alex Partridge",
   "t": "RSD, part two",
-  "v": 643378,
+  "v": 965328,
   "u": "https://www.instagram.com/reel/DgAbEQgtqKq/",
   "sq": 1
  },
@@ -461,7 +461,7 @@ export const POSTS: Post[] = [
   "p": "Instagram",
   "c": "Alex Partridge",
   "t": "AuDHD explained",
-  "v": 461669,
+  "v": 518839,
   "u": "https://www.instagram.com/reel/Df1-r_BirXm/",
   "sq": 1
  },
@@ -470,7 +470,7 @@ export const POSTS: Post[] = [
   "p": "Instagram",
   "c": "Alex Partridge",
   "t": "ADHD people are night owls",
-  "v": 270159,
+  "v": 345170,
   "u": "https://www.instagram.com/reel/Df1i6m1MH1_/",
   "sq": 1
  },
@@ -479,7 +479,7 @@ export const POSTS: Post[] = [
   "p": "Instagram",
   "c": "Alex Partridge",
   "t": "Every ADHD woman needs to hear this",
-  "v": 138187,
+  "v": 213611,
   "u": "https://www.instagram.com/reel/DgGgaWQC7RL/",
   "sq": 1
  },
@@ -488,7 +488,7 @@ export const POSTS: Post[] = [
   "p": "YouTube",
   "c": "TJ Power",
   "t": "Neuroscientist Explains: WORST vs BEST Dopamine Habits",
-  "v": 5115629,
+  "v": 5442037,
   "u": "https://www.youtube.com/watch?v=0S0aCIoJUl8"
  },
  {
@@ -496,7 +496,7 @@ export const POSTS: Post[] = [
   "p": "YouTube",
   "c": "TJ Power",
   "t": "Neuroscientist Explains: Replace Doomscrolling With Video Games",
-  "v": 1487430,
+  "v": 1826536,
   "u": "https://www.youtube.com/watch?v=IfgSsgpjAnQ"
  },
  {
@@ -504,7 +504,7 @@ export const POSTS: Post[] = [
   "p": "Instagram",
   "c": "Nicky Byrne HQ",
   "t": "Louis Walsh & Ronan Keating",
-  "v": 1129632,
+  "v": 1129971,
   "u": "https://www.instagram.com/reel/DCtJE-fpeub/",
   "vert": 1
  },
@@ -513,7 +513,7 @@ export const POSTS: Post[] = [
   "p": "Instagram",
   "c": "James Smith",
   "t": "Sadia Khan on The Problem With",
-  "v": 551655,
+  "v": 551715,
   "u": "https://www.instagram.com/reel/DRwRTHeE-5D/",
   "vert": 1
  },
@@ -522,7 +522,7 @@ export const POSTS: Post[] = [
   "p": "Instagram",
   "c": "James Smith",
   "t": "High performers and self-sabotage",
-  "v": 659422,
+  "v": 659508,
   "u": "https://www.instagram.com/reel/DWTMqhiAVjQ/",
   "vert": 1
  },
@@ -531,7 +531,7 @@ export const POSTS: Post[] = [
   "p": "Instagram",
   "c": "Nicky Byrne HQ",
   "t": "Jill Scott",
-  "v": 545526,
+  "v": 545549,
   "u": "https://www.instagram.com/reel/DGkW25wNyIV/",
   "vert": 1
  },
@@ -540,7 +540,7 @@ export const POSTS: Post[] = [
   "p": "Instagram",
   "c": "Nicky Byrne HQ",
   "t": "Coleen Rooney",
-  "v": 424945,
+  "v": 426784,
   "u": "https://www.instagram.com/reel/DHI_uvWNWmY/",
   "vert": 1
  },
@@ -549,7 +549,7 @@ export const POSTS: Post[] = [
   "p": "Instagram",
   "c": "James Smith",
   "t": "James Haskell",
-  "v": 377885,
+  "v": 377929,
   "u": "https://www.instagram.com/reel/DW3BIATEzL2/",
   "vert": 1
  },
@@ -558,7 +558,7 @@ export const POSTS: Post[] = [
   "p": "Instagram",
   "c": "Nicky Byrne HQ",
   "t": "Steve Collins",
-  "v": 373682,
+  "v": 373701,
   "u": "https://www.instagram.com/reel/DITAjIpNz7z/",
   "vert": 1
  },
@@ -567,7 +567,7 @@ export const POSTS: Post[] = [
   "p": "Instagram",
   "c": "James Smith",
   "t": "The Problem With",
-  "v": 292417,
+  "v": 292453,
   "u": "https://www.instagram.com/reel/DVK3Fcrkw-N/",
   "vert": 1
  },
@@ -576,7 +576,7 @@ export const POSTS: Post[] = [
   "p": "Instagram",
   "c": "Nicky Byrne HQ",
   "t": "Katie McCabe",
-  "v": 218598,
+  "v": 218762,
   "u": "https://www.instagram.com/reel/DNFrev_tr6G/",
   "vert": 1
  },
@@ -585,7 +585,7 @@ export const POSTS: Post[] = [
   "p": "Instagram",
   "c": "Nicky Byrne HQ",
   "t": "Bertie Ahern",
-  "v": 210710,
+  "v": 210750,
   "u": "https://www.instagram.com/reel/DNsFoUX2lpG/",
   "vert": 1
  },
@@ -594,7 +594,7 @@ export const POSTS: Post[] = [
   "p": "Instagram",
   "c": "Nicky Byrne HQ",
   "t": "Michael Flatley",
-  "v": 115338,
+  "v": 115414,
   "u": "https://www.instagram.com/reel/DByCGdVtsHW/",
   "vert": 1
  },
@@ -603,7 +603,7 @@ export const POSTS: Post[] = [
   "p": "YouTube",
   "c": "James Smith",
   "t": "Why buying a cool car will actually change your life",
-  "v": 84648,
+  "v": 103453,
   "u": "https://www.youtube.com/watch?v=PewJBWJGvM0"
  },
  {
@@ -611,7 +611,7 @@ export const POSTS: Post[] = [
   "p": "YouTube",
   "c": "Luther Wildin",
   "t": "Match day against Leyton Orient",
-  "v": 6328,
+  "v": 6379,
   "u": "https://www.youtube.com/watch?v=zMnNCjuosAA"
  },
  {
@@ -619,7 +619,7 @@ export const POSTS: Post[] = [
   "p": "Instagram",
   "c": "Nicky Byrne HQ",
   "t": "Michael Flatley — teaser",
-  "v": 76913,
+  "v": 76960,
   "u": "https://www.instagram.com/reel/DBvjSFqtIPW/",
   "vert": 1
  },
@@ -628,7 +628,7 @@ export const POSTS: Post[] = [
   "p": "Instagram",
   "c": "Batch LDN × Corduroy",
   "t": "The Batch Hackney set",
-  "v": 11912,
+  "v": 11931,
   "u": "https://www.instagram.com/reel/DZFw1dSsyb3/",
   "vert": 1
  },
@@ -637,7 +637,7 @@ export const POSTS: Post[] = [
   "p": "Instagram",
   "c": "Batch LDN × Lowlu",
   "t": "Members event at Lowlu",
-  "v": 10194,
+  "v": 10263,
   "u": "https://www.instagram.com/reel/DYXRgXZMC5R/",
   "vert": 1
  }

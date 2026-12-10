@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Guilherme Klai - Portifolio",
-  description: "Guilherme Klai, video editor: long-form YouTube, podcasts, trailers, reels and illustrated shorts. 14.5M views on posted work.",
+  description: "Guilherme Klai, video editor: long-form YouTube, podcasts, trailers, reels and illustrated shorts. 16M views on posted work.",
 };
 export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" };
 

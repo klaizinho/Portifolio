@@ -1,5 +1,5 @@
 "use client";
-/* "Under the video": the real Premiere timeline of TJ Power's 5.1M-view episode,
+/* "Under the video": the real Premiere timeline of TJ Power's 5.4M-view episode,
    built track by track as you scroll. The canvas is redrawn imperatively; texts are React. */
 import { useCallback, useEffect, useRef, useState } from "react";
 import { UNDER_STEPS as STEPS } from "@/lib/content";
@@ -74,7 +74,7 @@ export default function Under() {
 
   const writeNum = useCallback(() => {
     const s = S.current, st = STEPS[s.step]; if (!st || !num.current) return;
-    num.current.textContent = st.n < 0 ? (s.lang === "pt" ? "5,1M" : "5.1M") : String(Math.round(st.n * ez(s.q / 0.85)));
+    num.current.textContent = st.n < 0 ? (s.lang === "pt" ? "5,4M" : "5.4M") : String(Math.round(st.n * ez(s.q / 0.85)));
   }, []);
 
   useEffect(() => {
@@ -112,7 +112,7 @@ export default function Under() {
   const jump = (i: number) => { const rg = range(); window.scrollTo({ top: Math.round(rg.start + (rg.len * (i + 0.86)) / N), behavior: reduce ? "auto" : "smooth" }); };
 
   return (
-    <section className="un" id="under" ref={sec} aria-label="Under the video: the real Premiere timeline of a 5.1M-view episode">
+    <section className="un" id="under" ref={sec} aria-label="Under the video: the real Premiere timeline of a 5.4M-view episode">
       <div className="un-stage" ref={stage}>
         <div className="un-prev" ref={prevBox}>
           <div className="un-frame" ref={frame}>
